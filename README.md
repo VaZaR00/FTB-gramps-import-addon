@@ -3,6 +3,17 @@ Import data from [MyHeritage Family Tree Builder (FTB)](https://www.myheritage.c
 
 Addon reads local SQLite file of FTB project DB and **doesn't overwrite it!**
 
+---
+## 💎 Support the Author
+### Crypto
+| Coin | Network | Address |
+| :--- | :--- | :--- |
+| **USDT** | `TRC20` | `TGuqfuSCF4oUk3RE57EMef8R2NXEsxbEEw` |
+| **USDT / USDC / ETH / BNB** | `BEP20 (BSC)` | `0x303157681078432a9cebb48facc4583b00a1bf79` |
+
+> ⚠️ *Please make sure to select the matching network before sending.*
+---
+
 # [How to install](https://gramps-project.org/wiki/index.php/5.2_Addons#Manually_installed_Addons)
 
 # How to use
